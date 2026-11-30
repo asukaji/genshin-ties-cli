@@ -1,0 +1,21 @@
+{
+  "name": "genshin-ties-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A terminal client for CatForest's Genshin Ties",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asukaji/genshin-ties-cli.git"
+  },
+  "files": [
+    "cli.mjs",
+    "lib/"
+  ],
+  "bin": {
+    "genshin-ties": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
